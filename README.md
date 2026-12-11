@@ -57,6 +57,6 @@ Random Forest Classifier
 
    http://127.0.0.1:8000/home/
 
-/Project Developed By
+Project Developed By
 
 Riya Mariyam Ajith
