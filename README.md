@@ -3,7 +3,6 @@ Credit Card Fraud Detection System
 1) Project Overview
 
 Credit Card Fraud Detection is a machine learning-based web application developed using Python and Django.
-
 The system uses a Random Forest algorithm to identify whether a credit card transaction is legitimate or fraudulent.
 
 2) Objectives
@@ -25,7 +24,7 @@ The system uses a Random Forest algorithm to identify whether a credit card tran
 
 4) Machine Learning Algorithm
 
-Random Forest Classifier
+    Random Forest Classifier
 
 5) Project Features
 
