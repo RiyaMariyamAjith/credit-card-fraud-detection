@@ -1,0 +1,169 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>About | Credit Card Fraud Detection</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+
+<body class="about-page">
+
+
+    <!-- Navigation Bar -->
+
+    <nav class="navbar">
+
+        <h2 class="logo">
+            <img src="{% static 'images/logo1.jpg' %}" alt="Logo">
+            Fraud Detection System
+        </h2>
+
+        <ul class="nav-links">
+
+            <li><a href="{% url 'home' %}">Home</a></li>
+
+            <li><a href="{% url 'about' %}">About</a></li>
+
+            <li><a href="{% url 'predict' %}">Predict</a></li>
+
+            <li><a href="{% url 'login' %}">Login</a></li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- About Header -->
+
+    <section class="about-header">
+
+        <h1>About Our Project</h1>
+
+    </section>
+
+
+    <!-- About Content -->
+
+    <section class="about-content">
+
+        <h2>Project Overview</h2>
+
+        <p>
+            Credit Card Fraud Detection is a Machine Learning based project
+            designed to identify potentially fraudulent credit card
+            transactions.
+        </p>
+
+        <p>
+            With the rapid development of digital banking and online
+            payment systems, credit card transactions have increased
+            significantly.
+        </p>
+
+        <p>
+            This project focuses on developing a system that analyzes
+            transaction details and predicts whether a transaction is
+            legitimate or fraudulent.
+        </p>
+
+
+        <h2>Problem Statement</h2>
+
+        <p>
+            Credit card fraud is a major problem in the financial industry.
+            Fraudsters may use stolen card details or unauthorized access
+            to perform transactions without the cardholder's permission.
+        </p>
+
+        <p>
+            Therefore, an automated system is required to analyze
+            transaction information and identify suspicious activities.
+        </p>
+
+
+        <h2>Project Objectives</h2>
+
+        <ul>
+
+            <li>To understand credit card fraud and its impact.</li>
+
+            <li>To analyze credit card transaction datasets.</li>
+
+            <li>To identify patterns in fraudulent transactions.</li>
+
+            <li>To preprocess and prepare transaction data.</li>
+
+            <li>To develop a Machine Learning classification model.</li>
+
+            <li>To predict legitimate and fraudulent transactions.</li>
+
+            <li>To create a user-friendly web application using Django.</li>
+
+        </ul>
+
+
+        <h2>Technologies Used</h2>
+
+        <div class="technology-container">
+
+            <div class="technology-box">
+
+                <h3>Python</h3>
+
+                <p>Used for data processing and model development.</p>
+
+            </div>
+
+            <div class="technology-box">
+
+                <h3>Machine Learning</h3>
+
+                <p>Used to identify patterns and classify transactions.</p>
+
+            </div>
+
+            <div class="technology-box">
+
+                <h3>Pandas & NumPy</h3>
+
+                <p>Used for data manipulation and preprocessing.</p>
+
+            </div>
+
+            <div class="technology-box">
+
+                <h3>Django</h3>
+
+                <p>Used to develop the web application.</p>
+
+            </div>
+
+            <div class="technology-box">
+
+                <h3>HTML & CSS</h3>
+
+                <p>Used to design the website pages.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>Copyright 2026 | Credit Card Fraud Detection System</p>
+
+    </footer>
+
+
+</body>
+</html>

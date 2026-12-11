@@ -1,0 +1,144 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fraud Detection | Prediction</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+
+<body class="predict-page">
+
+    <nav class="navbar">
+
+        <h2 class="logo">Fraud Detection System</h2>
+
+        <ul class="nav-links"></ul>
+
+            <li><a href="{% url 'home' %}">Home</a></li>
+
+            <li><a href="{% url 'about' %}">About</a></li>
+
+        </ul>
+
+    </nav>
+
+
+    <div class="prediction-container">
+
+        <div class="prediction-box">
+
+            <h1>Credit Card Fraud Detection</h1>
+
+            <p>Upload your transaction CSV file here.</p>
+
+
+            {% if error %}
+
+                <p class="error-message">{{ error }}</p>
+
+            {% endif %}
+
+
+            <form method="POST" enctype="multipart/form-data">
+
+                {% csrf_token %}
+
+                <label for="csv_file">Upload CSV File</label>
+
+                <input
+                    type="file"
+                    id="csv_file"
+                    name="csv_file"
+                    accept=".csv"
+                    required
+                >
+
+                <button type="submit">Predict</button>
+
+            </form>
+
+        </div>
+
+
+        {% if results %}
+
+        <div class="prediction-results">
+
+            <h2>Prediction Results</h2>
+
+            <h3>
+                Fraudulent Transactions: {{ fraud }}
+            </h3>
+
+            <h3>
+                Legitimate Transactions: {{ legitimate }}
+            </h3>
+
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Amount</th>
+
+                        <th>Prediction Result</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+                    {% for row in results %}
+
+                    <tr>
+
+                        <td>{{ row.amount }}</td>
+
+                        <td>
+
+                            {% if row.status == 'FRAUDULENT' %}
+
+                                <span class="fraud">
+                                    {{ row.status }}
+                                </span>
+
+                            {% else %}
+
+                                <span class="legitimate">
+                                    {{ row.status }}
+                                </span>
+
+                            {% endif %}
+
+                        </td>
+
+                    </tr>
+
+                    {% endfor %}
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        {% endif %}
+
+    </div>
+
+</body>
+
+</html>

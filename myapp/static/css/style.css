@@ -1,0 +1,441 @@
+/* Common CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+
+/* Background Image */
+
+.home-page,
+.about-page,
+.login-page,
+.predict-page{
+    min-height: 100vh;
+
+    background-image: url("../images/home.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+/* Navigation Bar */
+
+.navbar {
+    width: 100%;
+    height: 80px;
+
+    background-color: #061b32;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 30px;
+}
+
+
+/* Logo */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+
+/* Logo Image */
+
+.logo img {
+    width: 45px;
+    height: 45px;
+
+    object-fit: contain;
+}
+
+
+/* Navigation Links */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.nav-links li a:hover {
+    color: #00d4ff;
+}
+
+
+/* Hero Section */
+
+.hero {
+    text-align: center;
+    padding: 100px 30px;
+
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.hero h2 {
+    margin-bottom: 20px;
+    color: white;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: white;
+}
+
+
+/* Content Section */
+
+.content-section {
+    text-align: center;
+    padding: 50px 30px;
+
+    background-color: rgba(0, 0, 0, 0.75);
+}
+
+.content-section h2 {
+    margin-bottom: 25px;
+    color: white;
+}
+
+.content-section p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+    color: white;
+}
+
+
+/* Features Section */
+
+.features-section {
+    text-align: center;
+    padding: 50px 30px;
+
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.features-section h2 {
+    margin-bottom: 30px;
+    color: white;
+}
+
+.feature-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.feature-box {
+    width: 250px;
+    padding: 30px;
+
+    background-color: #061b32;
+
+    border-radius: 10px;
+}
+
+.feature-box h3 {
+    color: white;
+}
+
+
+/* About Header */
+
+.about-header {
+    text-align: center;
+    padding: 60px 30px;
+
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.about-header h1 {
+    margin-bottom: 20px;
+    color: white;
+}
+
+.about-header p {
+    color: white;
+}
+
+
+/* About Content */
+
+.about-content {
+    padding: 40px;
+
+    background-color: rgba(0, 0, 0, 0.75);
+}
+
+.about-content h2 {
+    margin: 25px 0;
+    color: #00d4ff;
+}
+
+.about-content p {
+    color: white;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.about-content ul {
+    padding-left: 30px;
+    line-height: 2;
+}
+
+
+/* Technology Boxes */
+
+.technology-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.technology-box {
+    width: 250px;
+    padding: 25px;
+
+    background-color: #061b32;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.technology-box h3 {
+    color: #00d4ff;
+    margin-bottom: 15px;
+}
+
+.technology-box p {
+    color: white;
+}
+
+
+/* Login Form */
+
+.login-container {
+    width: 350px;
+    margin: 100px auto;
+    padding: 35px;
+
+    background-color: rgba(0, 0, 0, 0.8);
+
+    border-radius: 10px;
+    text-align: center;
+}
+
+.login-container h1 {
+    margin-bottom: 25px;
+    color: white;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+
+    background-color: #00aaff;
+    color: white;
+
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background-color: #0077aa;
+}
+
+.error {
+    color: red;
+    margin-bottom: 15px;
+}
+
+
+/* ==============================
+   PREDICTION PAGE
+================================ */
+
+.predict-page {
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    background-image: url("../images/predict.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+/* Prediction Container */
+
+.prediction-container {
+    width: 100%;
+    min-height: calc(100vh - 80px);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px 20px;
+}
+
+
+/* Prediction Box */
+
+.prediction-box {
+    width: 550px;
+    max-width: 95%;
+    padding: 40px;
+
+    background-color: rgba(255, 255, 255, 0.95);
+
+    border-radius: 15px;
+    text-align: center;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+}
+
+.prediction-box h1 {
+    color: #061b32;
+    margin-bottom: 15px;
+}
+
+.prediction-box p {
+    color: #444;
+    margin-bottom: 30px;
+}
+
+.prediction-box label {
+    display: block;
+    color: #061b32;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.prediction-box input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 25px;
+}
+
+.prediction-box button {
+    width: 165px;
+    padding: 13px;
+
+    background-color: #061b32;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.prediction-box button:hover {
+    background-color: #087ca7;
+}
+
+
+/* Prediction Results */
+
+.prediction-results {
+    width: 85%;
+    max-width: 1000px;
+
+    margin-top: 35px;
+    padding: 25px;
+
+    background-color: white;
+    color: #061b32;
+
+    border-radius: 12px;
+    text-align: center;
+}
+
+.prediction-results h2 {
+    margin-bottom: 20px;
+}
+
+.prediction-results table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.prediction-results th,
+.prediction-results td {
+    padding: 14px;
+    border: 1px solid #ddd;
+}
+
+.prediction-results th {
+    background-color: #061b32;
+    color: white;
+}
+
+
+/* Fraud and Legitimate */
+
+.fraud {
+    color: red;
+    font-weight: bold;
+}
+
+.legitimate {
+    color: green;
+    font-weight: bold;
+}
+
+
+/* Error Message */
+
+.error-message {
+    color: red;
+    font-weight: bold;
+}
