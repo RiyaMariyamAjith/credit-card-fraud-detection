@@ -56,6 +56,28 @@ Credit Card Fraud Detection System
 
    http://127.0.0.1:8000/home/
 
+
+
+7)Screenshot
+
+  a)home page
+  
+       <img width="1920" height="1020" alt="Screenshot 2026-12-11 104921" src="https://github.com/user-      attachments/assets/5ecaa10c-bfbf-436d-b4b1-2299a06a7121" />
+
+  b)About page
+  
+     <img width="1920" height="1020" alt="Screenshot 2026-12-11 104931" src="https://github.com/user-attachments/assets/3594150f-c1eb-4b7f-8427-40bae1f9eafc" />
+
+
+  c)login page
+  
+<img width="1920" height="1020" alt="Screenshot 2026-12-11 105155" src="https://github.com/user-attachments/assets/0af09674-7413-4423-a3ac-257a054b3186" />
+
+d)predict page
+
+<img width="1920" height="1020" alt="Screenshot 2026-12-11 104940" src="https://github.com/user-attachments/assets/8743e802-c5fc-434d-8e0c-13f258903024" />
+
+
 Project Developed By
 
 Riya Mariyam Ajith
