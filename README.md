@@ -61,12 +61,11 @@ Credit Card Fraud Detection System
 7)Screenshot
 
   a)home page
-  
-       <img width="1920" height="1020" alt="Screenshot 2026-12-11 104921" src="https://github.com/user-      attachments/assets/5ecaa10c-bfbf-436d-b4b1-2299a06a7121" />
+  <img width="1920" height="1020" alt="Screenshot 2026-12-11 104921" src="https://github.com/user-attachments/assets/11e7c28b-f34c-4bf8-a6eb-124b38ff0016" />
+
 
   b)About page
-  
-     <img width="1920" height="1020" alt="Screenshot 2026-12-11 104931" src="https://github.com/user-attachments/assets/3594150f-c1eb-4b7f-8427-40bae1f9eafc" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-11 104931" src="https://github.com/user-attachments/assets/fc7510d4-fe1c-4581-b784-be8ad5ee9809" />
 
 
   c)login page
